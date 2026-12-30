@@ -1,0 +1,137 @@
+{
+  "art": {
+    "surfaces": {
+      "chat": [
+        {
+          "dim": 0.3,
+          "fit": "cover",
+          "image": "art/picture.jpg"
+        }
+      ]
+    }
+  },
+  "authors": [],
+  "description": "Made with Yapfast's theme creator. Fonts: MuseoModerno (OFL-1.1), Pixelify Sans (OFL-1.1).",
+  "id": "local.creator.draft",
+  "license": "CC0-1.0 AND OFL-1.1",
+  "name": "Bonfire copy",
+  "preview": [],
+  "shape": {
+    "actions": {
+      "radius": 7.5
+    },
+    "avatar": {
+      "radius": 46.0
+    },
+    "button": {
+      "radius": 5.5
+    },
+    "card": {
+      "radius": 11.0
+    },
+    "chip": {
+      "radius": 7.5
+    },
+    "code": {
+      "radius": 3.5
+    },
+    "composer": {
+      "radius": 9.0
+    },
+    "dialog": {
+      "radius": 11.0
+    },
+    "embed": {
+      "radius": 3.5
+    },
+    "field": {
+      "radius": 5.5
+    },
+    "menu": {
+      "radius": 7.5
+    },
+    "message": {
+      "radius": 3.5
+    },
+    "outline_width": 0,
+    "radii": {
+      "large": 11.0,
+      "medium": 7.5,
+      "small": 3.5
+    },
+    "rail-icon": {
+      "radius": 14.5
+    },
+    "tile": {
+      "radius": 9.0
+    },
+    "tooltip": {
+      "radius": 5.5
+    }
+  },
+  "source": "",
+  "spacing": {
+    "density": "compact"
+  },
+  "theme_api": 1,
+  "type": {
+    "body": {
+      "font": "fonts/DisplayName-Modern.ttf"
+    },
+    "headings": {
+      "font": "fonts/DisplayName-8Bit.ttf"
+    },
+    "labels": {
+      "font": "fonts/DisplayName-Modern.ttf"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "bonfire",
+      "colours": {
+        "accent": "#9a27e6",
+        "accent-hover": "#ad4cf0",
+        "accent-soft": "#9a27e633",
+        "accent-text": "#bf78ff",
+        "account": "#000000cc",
+        "actions": "#00000080",
+        "active": "#2e2d3c",
+        "avatar": "#79788c",
+        "button-default": "#363543",
+        "button-default-hover": "#3f3e4c",
+        "chat": "#1d1c2c00",
+        "code": "#000000cc",
+        "composer": "#1d1c2c00",
+        "edge": "#070512",
+        "embed": "#15142300",
+        "faint": "#5a586b",
+        "field": "#1d1c2c00",
+        "hover": "#ffffff14",
+        "line": "#323140",
+        "link": "#00e5ff",
+        "live": "#3ecf7e",
+        "loud": "#ff8c42",
+        "menu": "#00000080",
+        "muted": "#b98cf0",
+        "on-accent": "#ffffff",
+        "outline": "#323140",
+        "outline-chat": "#323140",
+        "outline-field": "#323140",
+        "overlay": "#ffffff",
+        "panel": "#000000cc",
+        "rail": "#100e1d00",
+        "raised": "#00000080",
+        "reply-spine": "#52515c",
+        "row-hover": "#ffffff0f",
+        "secondary": "#c3c3cb",
+        "shimmer": "#ffffff10",
+        "sidebar": "#15142300",
+        "stage": "#1d1c2c00",
+        "sunken": "#0b0917",
+        "text": "#b98cf0",
+        "tooltip": "#000000"
+      }
+    }
+  },
+  "version": "1.0.0"
+}
